@@ -19,8 +19,6 @@ https://github.com/user-attachments/assets/763ea6aa-87d5-4e0a-9f05-a2bdaa82f40f
 
 </p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=TnNf300Bbxg">▶ Watch full 2-min demo on YouTube</a></p>
-
 ---
 
 ## The (short) story
